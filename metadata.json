@@ -1,0 +1,8 @@
+{
+  "name": "LUXORA ESTATES",
+  "description": "Discover Exceptional Living. Luxury residential estates, penthouses, villas, commercial landmarks, and property investment advisory across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

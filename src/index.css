@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/effect-fade";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+
+@layer base {
+  :root {
+    --lux-navy: #101C2C;
+    --lux-gold: #C6A66B;
+    --lux-gold-dark: #A6864C;
+    --lux-ivory: #F7F5F0;
+    --lux-white: #FFFFFF;
+    --lux-ink: #222222;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-sans-body {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom Swiper overrides for luxury architectural precision */
+.luxora-hero-swiper .swiper-pagination-bullet {
+  width: 28px;
+  height: 2px;
+  border-radius: 0;
+  background: rgba(255, 255, 255, 0.35);
+  opacity: 1;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxora-hero-swiper .swiper-pagination-bullet-active {
+  width: 48px;
+  background: #C6A66B;
+}
+
+.luxora-carousel .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: rgba(16, 28, 44, 0.22);
+  opacity: 1;
+  transition: all 0.25s ease;
+}
+
+.luxora-carousel .swiper-pagination-bullet-active {
+  width: 24px;
+  border-radius: 4px;
+  background: #C6A66B;
+}
+
+.luxora-dark-carousel .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.25);
+  opacity: 1;
+  transition: all 0.25s ease;
+}
+
+.luxora-dark-carousel .swiper-pagination-bullet-active {
+  width: 24px;
+  border-radius: 4px;
+  background: #C6A66B;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
